@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Build output
+**/bin/
+**/obj/
+
+# Rider
+.idea/
+
+# Misc
+.DS_Store
+.env
+
+# NuGet
+*.nupkg
+
+# Logs and datastores
+*.log
+
+# Migrations / Local DB
+*.db
+
+# Hangfire queues / storage (if any test db files)
+hangfire.db
+
+# Docker
+docker-compose.override.yml
+
